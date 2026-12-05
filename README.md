@@ -1,70 +1,39 @@
-<h1 align="center">Hi 👋, I'm Md Fakhre Azam Khan</h1>
+# Md Fakhre Azam Khan
 
-<h3 align="center">Full Stack Developer | B.Tech CSE</h3>
+I’m a full-stack developer based in Jamshedpur, India. I build web applications and Android apps in Java. I hold a B.Tech in Computer Science and Engineering from Roorkee Institute of Technology and am looking for an entry-level full-stack or software developer role.
 
-<p align="center">
-  <a href="https://azam-portfolio-nu.vercel.app/">Portfolio Website</a> ·
-  <a href="https://github.com/azamkhan870">GitHub Profile</a>
-</p>
+[View my portfolio](https://azam-portfolio-nu.vercel.app/) · [Email me](mailto:azamkhan90068@gmail.com)
 
----
+## Selected projects
 
-### 👨‍💻 About Me
+| Project | What I built |
+| --- | --- |
+| **RailOne Clone** | An independent Android demo of a railway journey planner. The Java app reads compressed train data, checks station order for direct routes, and saves demo bookings on the device. |
+| **Jarvis Voice Assistant** | An Android voice assistant that listens for “Hey Jarvis,” recognizes offline commands, and responds using text-to-speech. |
+| **TLC** | A media vault app for hiding selected photos and videos. |
+| **Borrow Ticket** | A railway booking web prototype with station autocomplete, a direction swap control, and account screens built with HTML, CSS, and JavaScript. |
+| **Cloud Computing Chatbot** | A Node.js chatbot with Dialogflow conversation flows for answering cloud computing questions. |
+| **Weather Forecasting Web App** | A responsive JavaScript interface that retrieves weather data from an external REST API. |
+| **Personal Portfolio** | A responsive site that presents my work, experience, and contact details. [Browse the source](https://github.com/azamkhan870/azam-portfolio). |
 
-- 🎓 B.Tech in Computer Science & Engineering — Roorkee Institute of Technology
-- 💻 Full Stack Developer interested in building responsive web applications
-- 🏢 Internship experience at Tata Motors in Full Stack and Frontend Development
-- 🌱 Exploring the MERN stack and improving my software development skills
-- 🎯 Open to suitable software development opportunities
+[See the full project list, including ongoing work](https://azam-portfolio-nu.vercel.app/#projects)
 
-### 🏢 Internship Experience
+## Experience
 
-**Tata Motors — Full Stack Intern**  
-*June 2024 – July 2024 | Jamshedpur, India*
-- Worked in a five-member team on corporate web applications.
-- Built a landing page integrated with a database.
-- Contributed to application data handling and data integrity.
+**Tata Motors · Full Stack Intern**  
+June–July 2024 · Jamshedpur, India
 
-**Tata Motors — Frontend Intern**  
-*July 2024 – August 2024 | Jamshedpur, India*
-- Developed responsive UI components using JavaScript.
-- Fixed frontend issues and participated in peer code reviews.
+Worked in a five-person team on corporate web applications. I built a landing page connected to a database and contributed to application data handling.
 
-### 🛠️ Technical Skills
+**Tata Motors · Frontend Intern**  
+July–August 2024 · Jamshedpur, India
 
-- **Languages:** Java, JavaScript
-- **Frontend:** HTML5, CSS3, React.js
-- **Databases:** MongoDB
-- **Tools:** Git, GitHub
-- **Additional:** Node.js, Dialogflow API, REST APIs
+Built responsive JavaScript components, fixed frontend issues, and participated in peer code reviews.
 
-### 🚀 Projects
+## Technical skills
 
-**1. IRCTC Booking System Simulation** — Ongoing
-- Developing a booking application with user authentication and search functionality.
-- Working on application data for user profiles and scheduling.
-- **Tech:** HTML5, CSS3, JavaScript, Git
-
-**2. Cloud Computing Chatbot**
-- Built an NLP chatbot using the Dialogflow API to answer cloud-related queries.
-- Designed conversational user flows.
-- **Tech:** Dialogflow API, Node.js, JavaScript, JSON
-
-**3. Weather Forecasting Web Application**
-- Built a weather application using external REST APIs.
-- Created a responsive interface to display live weather data.
-- **Tech:** HTML5, CSS3, JavaScript, REST APIs
-
-**4. Personal Portfolio Website**
-- Created a responsive portfolio to showcase my skills and projects.
-- **Live:** [azam-portfolio-nu.vercel.app](https://azam-portfolio-nu.vercel.app/)
-- **Repository:** [azam-portfolio](https://github.com/azamkhan870/azam-portfolio)
-
-### 📫 Connect
-
-- GitHub: [@azamkhan870](https://github.com/azamkhan870)
-- Portfolio: [Visit Website](https://azam-portfolio-nu.vercel.app/)
-
----
-
-<p align="center"><b>Learning, Building and Growing Every Day 🚀</b></p>
+| Area | Technologies |
+| --- | --- |
+| Web development | JavaScript, React, HTML, CSS, Node.js, REST APIs |
+| Mobile development | Java, Android Studio, Android text-to-speech |
+| Data and tools | MongoDB, JSON, Git, GitHub, Dialogflow |
